@@ -1,7 +1,7 @@
 services:
   db:
     image: postgres:16
-    container_name: odoo19-db
+    container_name: odoo20-db
     restart: unless-stopped
     shm_size: "1gb"
     environment:
@@ -31,8 +31,8 @@ services:
       start_period: 10s
 
   odoo:
-    image: odoo:19.0
-    container_name: odoo19
+    image: odoo:20.0
+    container_name: odoo20
     restart: unless-stopped
     shm_size: "1gb"
     stop_grace_period: 2m

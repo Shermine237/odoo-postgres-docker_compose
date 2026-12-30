@@ -1,6 +1,6 @@
-# Odoo 19 + PostgreSQL (Docker Compose)
+# Odoo 20 + PostgreSQL (Docker Compose)
 
-Ready-to-use local stack: Odoo **19.0** + PostgreSQL **16**.
+Ready-to-use local stack: Odoo **20.0** + PostgreSQL **16**.
 
 ## Requirements
 
@@ -24,7 +24,7 @@ Odoo will be available at: [http://localhost:8069](http://localhost:8069)
 
 On first launch:
 
-1. Create a database (e.g. `odoo19` — **do not** name it `master`)
+1. Create a database (e.g. `odoo20` — **do not** name it `master`)
 2. Master password (set in `volumes/odoo/conf/odoo.conf`): `admin`
 3. Wait until logs show `Modules loaded` (can take several minutes on Windows)
 4. Create the Odoo admin user via the setup wizard
