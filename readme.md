@@ -22,6 +22,8 @@ docker compose up -d
 
 Odoo will be available at: [http://localhost:8069](http://localhost:8069)
 
+Odoo 20 listens on `127.0.0.1` inside the container unless `http_interface = 0.0.0.0` is set in `odoo.conf`. Without it, `docker compose` shows `HTTP service running on 127.0.0.1:8069` and the browser on the host gets no reply. After a config change, recreate the container (`docker compose up -d --force-recreate odoo`) and check for `HTTP service running on 0.0.0.0:8069`.
+
 On first launch:
 
 1. Create a database (e.g. `odoo20` — **do not** name it `master`)
